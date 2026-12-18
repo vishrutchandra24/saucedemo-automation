@@ -10,7 +10,7 @@ class InventoryPage(BasePage):
     CART_LINK = (By.CSS_SELECTOR, ".shopping_cart_link")
 
     def is_loaded(self):
-        return self.is_visible(self.CONTAINER, timeout=5)
+        return self.is_visible(self.CONTAINER, timeout=2)
 
     def item_names(self):
         return [el.text for el in self.find_all(self.ITEM_NAMES)]

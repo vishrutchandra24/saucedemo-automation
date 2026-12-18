@@ -1,0 +1,20 @@
+[
+  {
+    "case_id": "remove_single_item",
+    "run": "Y",
+    "items": ["Sauce Labs Backpack"],
+    "remove": ["Sauce Labs Backpack"]
+  },
+  {
+    "case_id": "add_three_remove_one",
+    "run": "Y",
+    "items": ["Sauce Labs Backpack", "Sauce Labs Bike Light", "Sauce Labs Onesie"],
+    "remove": ["Sauce Labs Bike Light"]
+  },
+  {
+    "case_id": "add_two_remove_two",
+    "run": "Y",
+    "items": ["Sauce Labs Bolt T-Shirt", "Sauce Labs Fleece Jacket"],
+    "remove": ["Sauce Labs Bolt T-Shirt", "Sauce Labs Fleece Jacket"]
+  }
+]

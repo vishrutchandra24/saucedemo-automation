@@ -1,0 +1,9 @@
+case_id,run,username,password,should_pass,expected_error
+valid_standard_user,Y,standard_user,secret_sauce,TRUE,
+valid_problem_user,Y,problem_user,secret_sauce,TRUE,
+valid_performance_user,Y,performance_glitch_user,secret_sauce,TRUE,
+locked_out_user,Y,locked_out_user,secret_sauce,FALSE,"Sorry, this user has been locked out."
+wrong_password,Y,standard_user,wrong_pass,FALSE,Username and password do not match any user in this service
+empty_username,Y,,secret_sauce,FALSE,Username is required
+empty_password,Y,standard_user,,FALSE,Password is required
+disabled_example,N,nobody,nothing,FALSE,This row is switched off with run=N
